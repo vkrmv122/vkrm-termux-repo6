@@ -1,0 +1,23 @@
+Architectures: aarch64
+Codename: stable
+Components: main
+Date: Thu, 20 Nov 2025 10:22:34 +0000
+Label: vkrm-termux-repo
+Origin: vkrm-termux-repo
+Suite: stable
+MD5Sum:
+ 531f3f0111bc75a6deb07fc57bb5c4b6              158 Release
+ e8803e2927d04906d5a6698ac5b2a146           207417 main/binary-aarch64/Packages
+ c5323a7d7a1e1dcffcfc993a40adfb76            72977 main/binary-aarch64/Packages.gz
+SHA1:
+ 1eec8f88c89d8209f2780c1060228c62356bbfcd              158 Release
+ f2cd52fdb96b24fa6a19af49cb69a6a412007dff           207417 main/binary-aarch64/Packages
+ 7d6a219d3a5a463f0d2413ca75103285f29c3362            72977 main/binary-aarch64/Packages.gz
+SHA256:
+ 024dae56bdde6e161c7172c8dcf91d055a29aa3a84dc704d323cb11527fae874              158 Release
+ 9b49a97f892502d3db79e9f6b3b9e6b9d231c23487eea9669b6dd693a9f31b7a           207417 main/binary-aarch64/Packages
+ 111568d5ae41900604f3beefa2e3cddbc1e990922a1ed40bdac990f5b0b8bab9            72977 main/binary-aarch64/Packages.gz
+SHA512:
+ 7dc6c0935c8f6d1f7fb0f85385126d49e0e7371581bf5d457b56d4d51985eb3187aee589d67c5b9dbd9357879e41871a9e2e68336eda2a3216eea115eca4bdce              158 Release
+ 5ff77bf270260840020199cd91280fce38dfce626e5bc0937fe2af9c96f4a49064df085492ff001a6a344b8e78b3aa5d61e3645e77cc6b0cff901a845fe56007           207417 main/binary-aarch64/Packages
+ ce52e22c5567a8baca4167cd6a74a1b5ca84ae418771dd962b637bdedfadd70a25000f36b3a99a3d70e000585dc382d85be5354b510e8cef97fee0aec54b405d            72977 main/binary-aarch64/Packages.gz
