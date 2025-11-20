@@ -1,23 +1,23 @@
 Architectures: aarch64
 Codename: stable
 Components: main
-Date: Thu, 20 Nov 2025 10:50:32 +0000
+Date: Thu, 20 Nov 2025 11:24:51 +0000
 Label: vkrm-termux-repo
 Origin: vkrm-termux-repo
 Suite: stable
 MD5Sum:
- d9b355095ce37bfce7a7b129bf0e85d3              158 Release
- e0b7e646a2253c56ede00bfdf875d15f           327897 main/binary-aarch64/Packages
- b84e6848575790a3837c1a7e9163c5c3           114973 main/binary-aarch64/Packages.gz
+ 84ca70ba6e6d260a65274bb1a7d00474              158 Release
+ 859d70d939c28f89272ae85cfd8469a2            43203 main/binary-aarch64/Packages
+ 2bbb565b82454f0d9ae18bea9e65ae9e            16078 main/binary-aarch64/Packages.gz
 SHA1:
- 131026e9cb2658abfe145e9eff22bae596416bce              158 Release
- df723997f1e4b0595f4a23ab086477137ee6ffc6           327897 main/binary-aarch64/Packages
- 93c04ee04bc3af672bba4bd4ce1a1b355619ec4b           114973 main/binary-aarch64/Packages.gz
+ 5c845024955818ada73baf2d20b0c8d6c3be85c9              158 Release
+ e7c242d9963f2b9b2426a0583ebefb9b1e4cd9cc            43203 main/binary-aarch64/Packages
+ 525f8a0836f8e45c585c2da0701d2d215282d30e            16078 main/binary-aarch64/Packages.gz
 SHA256:
- 0d34dca7c5a8772579ee4e2d605b7e30bcd9d1f771d602fbcdb2e91f249f529c              158 Release
- 37917afcd28507d7d427c6afd7e0653821e87115a7b810260963fb319d3f07b4           327897 main/binary-aarch64/Packages
- d73338d764f0d2f7ea9128a4632a83944faa803f775e7def7630d8dab0074db5           114973 main/binary-aarch64/Packages.gz
+ a8c19da692247c3d802a27ba7049f028703a5a5ff20a0cde1657f76aee887e1a              158 Release
+ 22842270874ab96d8a7a4894d7df89337ce9b8f42ec96b979e8e631414749a25            43203 main/binary-aarch64/Packages
+ cfd907cb8541828536b6c9b1ae2c90940da3e396e6f56a60a742efd3862f7874            16078 main/binary-aarch64/Packages.gz
 SHA512:
- c1148f6cf2832a6f6691c0ec2da11e1fd533cef9ae0bc8ed4cffa9adec0eccca7156e0ae01476eefb0090e964baff2fc19e3d2ec6921cb0994c663621837f298              158 Release
- 376c3adf829c8233ed63b442f0b2300aa190594a5f7daa9b4d0bb0b7ff950b4164bf38a9350e5b95484dae831f27343155fa02caa6e506bb82965f0a02cb1ca0           327897 main/binary-aarch64/Packages
- 6c7a2b7e2ae76f32706c90e06f05d87234bdfd507f92f23000a68683752e2141f85e95624a1d86755e030dfe9da41db15bd11e5038720f18d341aa618f196fda           114973 main/binary-aarch64/Packages.gz
+ 40d16207947b2ee732f25963f34e603f47a2cebc631ce5820c633d6f403f6db2e4676250631ab2ffe3551dd66756c8f7ac50670db9f47b7acccec7df2d25c595              158 Release
+ 03ddceaad4ef18d80d98382ce92101928e852d96b97ba4d4f56a1dd280f25bbd0e23ddafcc20db25d17ffc129db9ed654a7946b923227fb67bf80a87b1fa75a5            43203 main/binary-aarch64/Packages
+ fb2679277db96fcbb6a5926c9cc18039a491ce2cd1f76897b1ca684ae68e55e6fcaa7482fce5bdc8347d0c944acd11b87bfc5bb222125d4555bb76ac6553e9f1            16078 main/binary-aarch64/Packages.gz
